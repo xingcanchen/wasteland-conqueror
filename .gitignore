@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+*.epub
+地图包/
+.claude/
+.desktop-data/
+*.log
+*.tsbuildinfo
